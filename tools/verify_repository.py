@@ -41,8 +41,8 @@ try:
 except Exception as exc:
     fail(f"PACK_METADATA.json is invalid: {exc}")
 
-if meta.get("license") != "CC-BY-4.0":
-    fail("PACK_METADATA.json license must be CC-BY-4.0")
+if meta.get("license") not in {"CC-BY-4.0", "Apache-2.0 AND CC-BY-4.0"}:
+    fail("PACK_METADATA.json license must be CC-BY-4.0 or Apache-2.0 AND CC-BY-4.0")
 if meta.get("status") != "public-release":
     fail("PACK_METADATA.json status must be public-release")
 

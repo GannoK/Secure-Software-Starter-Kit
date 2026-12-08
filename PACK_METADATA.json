@@ -21,6 +21,6 @@
   ],
   "repository": "https://github.com/GannoK/Secure-Software-Starter-Kit",
   "repository_project_name": "Secure Software Starter Kit",
-  "license": "CC-BY-4.0",
+  "license": "Apache-2.0 AND CC-BY-4.0",
   "creator": "Kyle Gannon (GannoK)"
 }
